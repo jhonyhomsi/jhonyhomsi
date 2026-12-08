@@ -12,7 +12,7 @@ IT Administrator in Koura, Lebanon. I run the IT for Saint Thérèse School in A
 ## Currently working on
 
 - Rebuilding the school network: routed VLANs, MikroTik routing and UniFi Wi-Fi
-- A read-only network console for monitoring the school's devices
+- [Harbor Net](https://github.com/jhonyhomsi/harbor-net): a read-only network operations console for the school network (FastAPI, SNMP, SSH)
 - A machine-learning intrusion prevention system trained on CIC-IDS 2018
 
 ## Contact
