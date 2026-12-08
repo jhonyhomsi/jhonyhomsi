@@ -1,16 +1,20 @@
-## Hi there 👋
+# Jhony Homsi
 
-<!--
-**jhonyhomsi/jhonyhomsi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT Administrator in Koura, Lebanon. I run the IT for Saint Thérèse School in Amioun: network, servers, CCTV and two computer labs. Outside work I self-host on an Ubuntu server and build tools in Python.
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Networking:** MikroTik, UniFi, VLANs, OPNsense, pfSense, TCP/IP, Tailscale
+- **Systems:** Windows Server, Linux (Ubuntu), Proxmox, Docker, PowerShell
+- **Automation:** Ansible, Jenkins, Python
+- **Web:** Next.js, React, TypeScript, Express, FastAPI, MongoDB
+
+## Currently working on
+
+- Rebuilding the school network: routed VLANs, MikroTik routing and UniFi Wi-Fi
+- A read-only network console for monitoring the school's devices
+- A machine-learning intrusion prevention system trained on CIC-IDS 2018
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/jhonyhomsi) · johnnyhomsi6@gmail.com
